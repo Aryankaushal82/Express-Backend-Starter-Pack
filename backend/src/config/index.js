@@ -1,6 +1,4 @@
-const dotevnv = require('dotenv');
-dotevnv.config();   
-
-module.exports = {
-    PORT: process.env.PORT
+module.exports={
+    serverConfig: require('./serverConfig'),
+    logger: require('./loggerConfig')
 }
